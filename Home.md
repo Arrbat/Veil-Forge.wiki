@@ -14,16 +14,6 @@ Currently, Veil-Forge includes several core features for protecting applications
 
 - Key and nonce obfuscation — the provided key and nonce are encrypted using an additional HKDF-derived key and a constant meta-nonce for added protection.
 
-# Ambitions
+- Anti-debug techniques 
 
-Security is a moving target, and Veil-Forge is just getting started. Planned improvements include:
-
-- Modify the execution flow of the target application to avoid triggering antivirus detections, which currently flag the process as malicious.
-
-- Replace static values with dynamically generated ones for enhanced unpredictability.
-
-- Extend obfuscation to the entire application, not just the embedded payload, to prevent external inspection.
-
-- Introduce dynamic re-encryption and re-obfuscation, disabling or transforming security components when they are no longer needed.
-
-- Implement polymorphism, so each build and runtime instance is unique, further complicating reverse engineering efforts.
+- Process Hollowing technique (Process injection)
